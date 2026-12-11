@@ -1,0 +1,241 @@
+date,location_id,borough,zone,trips,long_waits
+2025-03-03,17,Brooklyn,Bedford,213,20
+2025-03-03,61,Brooklyn,Crown Heights North,360,37
+2025-03-03,68,Manhattan,East Chelsea,336,36
+2025-03-03,76,Brooklyn,East New York,293,20
+2025-03-03,161,Manhattan,Midtown Center,443,31
+2025-03-03,162,Manhattan,Midtown East,307,23
+2025-03-03,164,Manhattan,Midtown South,238,16
+2025-03-03,170,Manhattan,Murray Hill,301,22
+2025-03-03,181,Brooklyn,Park Slope,312,25
+2025-03-03,230,Manhattan,Times Sq/Theatre District,255,17
+2025-03-03,231,Manhattan,TriBeCa/Civic Center,344,33
+2025-03-03,246,Manhattan,West Chelsea/Hudson Yards,534,51
+2025-03-04,17,Brooklyn,Bedford,248,25
+2025-03-04,61,Brooklyn,Crown Heights North,365,27
+2025-03-04,68,Manhattan,East Chelsea,358,39
+2025-03-04,76,Brooklyn,East New York,286,21
+2025-03-04,161,Manhattan,Midtown Center,460,41
+2025-03-04,162,Manhattan,Midtown East,331,42
+2025-03-04,164,Manhattan,Midtown South,296,32
+2025-03-04,170,Manhattan,Murray Hill,317,36
+2025-03-04,181,Brooklyn,Park Slope,357,27
+2025-03-04,230,Manhattan,Times Sq/Theatre District,308,35
+2025-03-04,231,Manhattan,TriBeCa/Civic Center,406,47
+2025-03-04,246,Manhattan,West Chelsea/Hudson Yards,571,60
+2025-03-05,17,Brooklyn,Bedford,265,33
+2025-03-05,61,Brooklyn,Crown Heights North,423,49
+2025-03-05,68,Manhattan,East Chelsea,412,60
+2025-03-05,76,Brooklyn,East New York,370,53
+2025-03-05,161,Manhattan,Midtown Center,535,98
+2025-03-05,162,Manhattan,Midtown East,359,61
+2025-03-05,164,Manhattan,Midtown South,359,65
+2025-03-05,170,Manhattan,Murray Hill,323,68
+2025-03-05,181,Brooklyn,Park Slope,507,56
+2025-03-05,230,Manhattan,Times Sq/Theatre District,332,57
+2025-03-05,231,Manhattan,TriBeCa/Civic Center,332,62
+2025-03-05,246,Manhattan,West Chelsea/Hudson Yards,430,76
+2025-03-06,17,Brooklyn,Bedford,360,38
+2025-03-06,61,Brooklyn,Crown Heights North,463,46
+2025-03-06,68,Manhattan,East Chelsea,409,44
+2025-03-06,76,Brooklyn,East New York,394,33
+2025-03-06,161,Manhattan,Midtown Center,462,58
+2025-03-06,162,Manhattan,Midtown East,329,42
+2025-03-06,164,Manhattan,Midtown South,360,45
+2025-03-06,170,Manhattan,Murray Hill,388,40
+2025-03-06,181,Brooklyn,Park Slope,456,34
+2025-03-06,230,Manhattan,Times Sq/Theatre District,300,28
+2025-03-06,231,Manhattan,TriBeCa/Civic Center,473,55
+2025-03-06,246,Manhattan,West Chelsea/Hudson Yards,544,51
+2025-03-07,17,Brooklyn,Bedford,292,28
+2025-03-07,61,Brooklyn,Crown Heights North,504,61
+2025-03-07,68,Manhattan,East Chelsea,450,37
+2025-03-07,76,Brooklyn,East New York,361,48
+2025-03-07,161,Manhattan,Midtown Center,373,34
+2025-03-07,162,Manhattan,Midtown East,262,26
+2025-03-07,164,Manhattan,Midtown South,324,32
+2025-03-07,170,Manhattan,Murray Hill,399,45
+2025-03-07,181,Brooklyn,Park Slope,520,52
+2025-03-07,230,Manhattan,Times Sq/Theatre District,297,26
+2025-03-07,231,Manhattan,TriBeCa/Civic Center,452,47
+2025-03-07,246,Manhattan,West Chelsea/Hudson Yards,441,37
+2025-03-10,17,Brooklyn,Bedford,223,9
+2025-03-10,61,Brooklyn,Crown Heights North,300,18
+2025-03-10,68,Manhattan,East Chelsea,275,18
+2025-03-10,76,Brooklyn,East New York,277,21
+2025-03-10,161,Manhattan,Midtown Center,409,29
+2025-03-10,162,Manhattan,Midtown East,252,15
+2025-03-10,164,Manhattan,Midtown South,250,13
+2025-03-10,170,Manhattan,Murray Hill,259,16
+2025-03-10,181,Brooklyn,Park Slope,313,19
+2025-03-10,230,Manhattan,Times Sq/Theatre District,219,10
+2025-03-10,231,Manhattan,TriBeCa/Civic Center,297,24
+2025-03-10,246,Manhattan,West Chelsea/Hudson Yards,309,19
+2025-03-11,17,Brooklyn,Bedford,242,21
+2025-03-11,61,Brooklyn,Crown Heights North,304,27
+2025-03-11,68,Manhattan,East Chelsea,360,30
+2025-03-11,76,Brooklyn,East New York,273,19
+2025-03-11,161,Manhattan,Midtown Center,465,35
+2025-03-11,162,Manhattan,Midtown East,302,22
+2025-03-11,164,Manhattan,Midtown South,278,28
+2025-03-11,170,Manhattan,Murray Hill,308,16
+2025-03-11,181,Brooklyn,Park Slope,360,18
+2025-03-11,230,Manhattan,Times Sq/Theatre District,291,22
+2025-03-11,231,Manhattan,TriBeCa/Civic Center,372,32
+2025-03-11,246,Manhattan,West Chelsea/Hudson Yards,402,34
+2025-03-12,17,Brooklyn,Bedford,216,24
+2025-03-12,61,Brooklyn,Crown Heights North,371,33
+2025-03-12,68,Manhattan,East Chelsea,417,28
+2025-03-12,76,Brooklyn,East New York,310,20
+2025-03-12,161,Manhattan,Midtown Center,472,43
+2025-03-12,162,Manhattan,Midtown East,357,34
+2025-03-12,164,Manhattan,Midtown South,297,12
+2025-03-12,170,Manhattan,Murray Hill,379,36
+2025-03-12,181,Brooklyn,Park Slope,357,27
+2025-03-12,230,Manhattan,Times Sq/Theatre District,320,16
+2025-03-12,231,Manhattan,TriBeCa/Civic Center,420,40
+2025-03-12,246,Manhattan,West Chelsea/Hudson Yards,483,42
+2025-03-13,17,Brooklyn,Bedford,306,38
+2025-03-13,61,Brooklyn,Crown Heights North,414,39
+2025-03-13,68,Manhattan,East Chelsea,366,38
+2025-03-13,76,Brooklyn,East New York,329,25
+2025-03-13,161,Manhattan,Midtown Center,516,63
+2025-03-13,162,Manhattan,Midtown East,399,45
+2025-03-13,164,Manhattan,Midtown South,342,29
+2025-03-13,170,Manhattan,Murray Hill,363,32
+2025-03-13,181,Brooklyn,Park Slope,427,24
+2025-03-13,230,Manhattan,Times Sq/Theatre District,314,32
+2025-03-13,231,Manhattan,TriBeCa/Civic Center,432,49
+2025-03-13,246,Manhattan,West Chelsea/Hudson Yards,546,55
+2025-03-14,17,Brooklyn,Bedford,324,30
+2025-03-14,61,Brooklyn,Crown Heights North,551,54
+2025-03-14,68,Manhattan,East Chelsea,429,47
+2025-03-14,76,Brooklyn,East New York,415,23
+2025-03-14,161,Manhattan,Midtown Center,335,31
+2025-03-14,162,Manhattan,Midtown East,298,24
+2025-03-14,164,Manhattan,Midtown South,293,29
+2025-03-14,170,Manhattan,Murray Hill,372,33
+2025-03-14,181,Brooklyn,Park Slope,457,37
+2025-03-14,230,Manhattan,Times Sq/Theatre District,224,19
+2025-03-14,231,Manhattan,TriBeCa/Civic Center,475,29
+2025-03-14,246,Manhattan,West Chelsea/Hudson Yards,386,48
+2025-03-17,17,Brooklyn,Bedford,199,10
+2025-03-17,61,Brooklyn,Crown Heights North,301,19
+2025-03-17,68,Manhattan,East Chelsea,250,19
+2025-03-17,76,Brooklyn,East New York,310,21
+2025-03-17,161,Manhattan,Midtown Center,331,15
+2025-03-17,162,Manhattan,Midtown East,265,21
+2025-03-17,164,Manhattan,Midtown South,261,19
+2025-03-17,170,Manhattan,Murray Hill,263,23
+2025-03-17,181,Brooklyn,Park Slope,328,21
+2025-03-17,230,Manhattan,Times Sq/Theatre District,258,19
+2025-03-17,231,Manhattan,TriBeCa/Civic Center,305,15
+2025-03-17,246,Manhattan,West Chelsea/Hudson Yards,292,15
+2025-03-18,17,Brooklyn,Bedford,195,11
+2025-03-18,61,Brooklyn,Crown Heights North,336,24
+2025-03-18,68,Manhattan,East Chelsea,350,31
+2025-03-18,76,Brooklyn,East New York,272,23
+2025-03-18,161,Manhattan,Midtown Center,465,28
+2025-03-18,162,Manhattan,Midtown East,304,15
+2025-03-18,164,Manhattan,Midtown South,299,18
+2025-03-18,170,Manhattan,Murray Hill,327,18
+2025-03-18,181,Brooklyn,Park Slope,339,28
+2025-03-18,230,Manhattan,Times Sq/Theatre District,275,17
+2025-03-18,231,Manhattan,TriBeCa/Civic Center,399,23
+2025-03-18,246,Manhattan,West Chelsea/Hudson Yards,439,27
+2025-03-19,17,Brooklyn,Bedford,250,16
+2025-03-19,61,Brooklyn,Crown Heights North,383,28
+2025-03-19,68,Manhattan,East Chelsea,359,23
+2025-03-19,76,Brooklyn,East New York,293,18
+2025-03-19,161,Manhattan,Midtown Center,452,31
+2025-03-19,162,Manhattan,Midtown East,335,30
+2025-03-19,164,Manhattan,Midtown South,313,33
+2025-03-19,170,Manhattan,Murray Hill,350,31
+2025-03-19,181,Brooklyn,Park Slope,313,14
+2025-03-19,230,Manhattan,Times Sq/Theatre District,315,23
+2025-03-19,231,Manhattan,TriBeCa/Civic Center,421,30
+2025-03-19,246,Manhattan,West Chelsea/Hudson Yards,417,30
+2025-03-20,17,Brooklyn,Bedford,304,28
+2025-03-20,61,Brooklyn,Crown Heights North,464,34
+2025-03-20,68,Manhattan,East Chelsea,419,25
+2025-03-20,76,Brooklyn,East New York,326,18
+2025-03-20,161,Manhattan,Midtown Center,493,48
+2025-03-20,162,Manhattan,Midtown East,368,37
+2025-03-20,164,Manhattan,Midtown South,335,39
+2025-03-20,170,Manhattan,Murray Hill,381,39
+2025-03-20,181,Brooklyn,Park Slope,409,37
+2025-03-20,230,Manhattan,Times Sq/Theatre District,293,25
+2025-03-20,231,Manhattan,TriBeCa/Civic Center,416,40
+2025-03-20,246,Manhattan,West Chelsea/Hudson Yards,449,34
+2025-03-21,17,Brooklyn,Bedford,346,54
+2025-03-21,61,Brooklyn,Crown Heights North,598,66
+2025-03-21,68,Manhattan,East Chelsea,449,34
+2025-03-21,76,Brooklyn,East New York,402,22
+2025-03-21,161,Manhattan,Midtown Center,353,24
+2025-03-21,162,Manhattan,Midtown East,264,18
+2025-03-21,164,Manhattan,Midtown South,344,39
+2025-03-21,170,Manhattan,Murray Hill,406,49
+2025-03-21,181,Brooklyn,Park Slope,464,39
+2025-03-21,230,Manhattan,Times Sq/Theatre District,270,22
+2025-03-21,231,Manhattan,TriBeCa/Civic Center,412,42
+2025-03-21,246,Manhattan,West Chelsea/Hudson Yards,422,38
+2025-03-24,17,Brooklyn,Bedford,222,22
+2025-03-24,61,Brooklyn,Crown Heights North,353,29
+2025-03-24,68,Manhattan,East Chelsea,370,10
+2025-03-24,76,Brooklyn,East New York,255,20
+2025-03-24,161,Manhattan,Midtown Center,418,24
+2025-03-24,162,Manhattan,Midtown East,283,16
+2025-03-24,164,Manhattan,Midtown South,306,20
+2025-03-24,170,Manhattan,Murray Hill,267,25
+2025-03-24,181,Brooklyn,Park Slope,330,20
+2025-03-24,230,Manhattan,Times Sq/Theatre District,325,20
+2025-03-24,231,Manhattan,TriBeCa/Civic Center,312,16
+2025-03-24,246,Manhattan,West Chelsea/Hudson Yards,443,25
+2025-03-25,17,Brooklyn,Bedford,231,21
+2025-03-25,61,Brooklyn,Crown Heights North,345,19
+2025-03-25,68,Manhattan,East Chelsea,405,18
+2025-03-25,76,Brooklyn,East New York,309,23
+2025-03-25,161,Manhattan,Midtown Center,474,25
+2025-03-25,162,Manhattan,Midtown East,324,18
+2025-03-25,164,Manhattan,Midtown South,338,20
+2025-03-25,170,Manhattan,Murray Hill,315,19
+2025-03-25,181,Brooklyn,Park Slope,362,25
+2025-03-25,230,Manhattan,Times Sq/Theatre District,300,34
+2025-03-25,231,Manhattan,TriBeCa/Civic Center,436,32
+2025-03-25,246,Manhattan,West Chelsea/Hudson Yards,477,39
+2025-03-26,17,Brooklyn,Bedford,287,22
+2025-03-26,61,Brooklyn,Crown Heights North,457,37
+2025-03-26,68,Manhattan,East Chelsea,409,31
+2025-03-26,76,Brooklyn,East New York,379,34
+2025-03-26,161,Manhattan,Midtown Center,534,37
+2025-03-26,162,Manhattan,Midtown East,354,23
+2025-03-26,164,Manhattan,Midtown South,371,38
+2025-03-26,170,Manhattan,Murray Hill,412,22
+2025-03-26,181,Brooklyn,Park Slope,433,33
+2025-03-26,230,Manhattan,Times Sq/Theatre District,363,32
+2025-03-26,231,Manhattan,TriBeCa/Civic Center,446,37
+2025-03-26,246,Manhattan,West Chelsea/Hudson Yards,493,26
+2025-03-27,17,Brooklyn,Bedford,272,22
+2025-03-27,61,Brooklyn,Crown Heights North,450,53
+2025-03-27,68,Manhattan,East Chelsea,432,34
+2025-03-27,76,Brooklyn,East New York,361,21
+2025-03-27,161,Manhattan,Midtown Center,522,51
+2025-03-27,162,Manhattan,Midtown East,354,24
+2025-03-27,164,Manhattan,Midtown South,369,31
+2025-03-27,170,Manhattan,Murray Hill,398,45
+2025-03-27,181,Brooklyn,Park Slope,481,62
+2025-03-27,230,Manhattan,Times Sq/Theatre District,329,38
+2025-03-27,231,Manhattan,TriBeCa/Civic Center,421,37
+2025-03-27,246,Manhattan,West Chelsea/Hudson Yards,494,45
+2025-03-28,17,Brooklyn,Bedford,352,36
+2025-03-28,61,Brooklyn,Crown Heights North,483,48
+2025-03-28,68,Manhattan,East Chelsea,467,40
+2025-03-28,76,Brooklyn,East New York,433,30
+2025-03-28,161,Manhattan,Midtown Center,410,27
+2025-03-28,162,Manhattan,Midtown East,316,26
+2025-03-28,164,Manhattan,Midtown South,346,33
+2025-03-28,170,Manhattan,Murray Hill,439,44
+2025-03-28,181,Brooklyn,Park Slope,439,41
+2025-03-28,230,Manhattan,Times Sq/Theatre District,235,13
+2025-03-28,231,Manhattan,TriBeCa/Civic Center,424,36
+2025-03-28,246,Manhattan,West Chelsea/Hudson Yards,415,41
