@@ -11,8 +11,8 @@
 | File | What it does |
 | --- | --- |
 | `fetch_tlc.ipynb` | Queries NYC Open Data once per evening (20 queries) and writes `lyft_evening_waits_mar2025.csv` |
-| `analysis.py` | Builds real shortfalls, fits response curves, solves LP vs MIP, runs the optimizer's-curse check |
-| `lyft_evening_waits_mar2025.csv` | The 240-row output of `fetch_tlc.ipynb`, included so you can skip step 1 |
+| `analysis.ipynb` | Builds real shortfalls, fits response curves, solves LP vs MIP, runs the optimizer's-curse check |
+| `lyft_evening_waits_mar2025.csv` | The 240-row output of `fetch_tlc.ipynb` |
 | `requirements.txt` | Pinned package versions |
 
 ## The question
